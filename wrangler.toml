@@ -1,9 +1,0 @@
-name = "superapp-pn-v4"
-main = "worker.mjs"
-compatibility_date = "2026-12-23"
-keep_vars = true
-
-[assets]
-directory = "./public"
-binding = "ASSETS"
-run_worker_first = ["/api/*"]
